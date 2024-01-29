@@ -8,7 +8,7 @@ or download this repo's code from github.
 but, I would recommend downloading direct zip file.
 As our project is not  published on Google Developers, you need to install using third Party method, donn worry- it will be safe. Just download
 
-### [⬇️Download.zip](https://github.com/howdysukh/deceptive-patterns-detector
+### [⬇️Download.zip](https://github.com/howdysukh/deceptive-patterns-detector)
 
 ## Browser Compatibility
 | Browser         	| Is compatible? 	| Tested versions                                                               	|
